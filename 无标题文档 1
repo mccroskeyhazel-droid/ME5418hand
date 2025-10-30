@@ -1,0 +1,4 @@
+conda activate env_isaaclab
+cd Shadow_hand
+pip install -e .
+PYTHONPATH=$PYTHONPATH:/home/xu/Shadow_hand/source python scripts/sb3/train.py --task Template-Shadow-Hand-Direct-v0 --num_envs 64

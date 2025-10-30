@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shadow-hand"
+version = "0.1.0"
+description = "ShadowHand direct RL task integration for Isaac Lab."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Xu" }]
+dependencies = []
+
+[tool.setuptools]
+package-dir = { "" = "source" }
+
+[tool.setuptools.packages.find]
+where = ["source"]
